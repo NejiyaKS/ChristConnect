@@ -1,0 +1,325 @@
+{
+  "organizations": [
+    {
+      "id": "org-1",
+      "name": "Tech Club",
+      "slug": "tech-club",
+      "description": "The official technology club of the campus",
+      "logo_url": null,
+      "created_at": "2026-02-07T04:52:20.424Z"
+    },
+    {
+      "id": "org-2",
+      "name": "Cultural Committee",
+      "slug": "cultural-committee",
+      "description": "Organizing cultural events and fests",
+      "logo_url": null,
+      "created_at": "2026-02-07T04:52:20.425Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-1",
+      "organization_id": "org-1",
+      "title": "HackNight 2026",
+      "slug": "hacknight-2026",
+      "description": "A 24-hour coding marathon where developers build innovative solutions. Join us for an electrifying night of coding, networking, and prizes!",
+      "short_description": "24-hour coding marathon with exciting prizes",
+      "event_type": "hackathon",
+      "status": "published",
+      "start_date": "2026-02-15T18:00:00",
+      "end_date": "2026-02-16T18:00:00",
+      "location": "Main Auditorium, Tech Block",
+      "tags": [
+        "coding",
+        "hackathon",
+        "technology",
+        "innovation",
+        "prizes"
+      ],
+      "cover_image": null,
+      "theme_config": {
+        "preset": "neon",
+        "primaryColor": "#00ff88",
+        "secondaryColor": "#ff00ff",
+        "backgroundColor": "#0a0a0a",
+        "textColor": "#ffffff",
+        "accentColor": "#00d4ff",
+        "fontFamily": "Orbitron"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true,
+        "schedule": true
+      },
+      "created_at": "2026-02-07T04:52:20.425Z",
+      "updated_at": "2026-02-07T04:52:20.425Z"
+    },
+    {
+      "id": "evt-2",
+      "organization_id": "org-2",
+      "title": "Spring Cultural Fest",
+      "slug": "spring-fest-2026",
+      "description": "Annual cultural festival featuring music, dance, drama, and art. Three days of celebration showcasing talent from across departments.",
+      "short_description": "Annual fest with music, dance, and drama",
+      "event_type": "fest",
+      "status": "published",
+      "start_date": "2026-03-01T10:00:00",
+      "end_date": "2026-03-03T22:00:00",
+      "location": "Open Air Theatre",
+      "tags": [
+        "culture",
+        "music",
+        "dance",
+        "art",
+        "festival"
+      ],
+      "cover_image": null,
+      "theme_config": {
+        "preset": "professional",
+        "primaryColor": "#1e40af",
+        "secondaryColor": "#f8fafc",
+        "backgroundColor": "#ffffff",
+        "textColor": "#1e293b",
+        "accentColor": "#f59e0b",
+        "fontFamily": "Inter"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T04:52:20.425Z",
+      "updated_at": "2026-02-07T04:52:20.425Z"
+    },
+    {
+      "id": "evt-3",
+      "organization_id": "org-1",
+      "title": "AI Workshop Series",
+      "slug": "ai-workshop-2026",
+      "description": "Learn the fundamentals of artificial intelligence and machine learning in this hands-on workshop series. Perfect for beginners!",
+      "short_description": "Hands-on AI/ML workshop for beginners",
+      "event_type": "workshop",
+      "status": "published",
+      "start_date": "2026-02-20T14:00:00",
+      "end_date": "2026-02-20T18:00:00",
+      "location": "Computer Lab 3, Tech Block",
+      "tags": [
+        "AI",
+        "machine learning",
+        "workshop",
+        "technology",
+        "learning"
+      ],
+      "cover_image": null,
+      "theme_config": {
+        "preset": "minimal",
+        "primaryColor": "#171717",
+        "secondaryColor": "#fafafa",
+        "backgroundColor": "#ffffff",
+        "textColor": "#171717",
+        "accentColor": "#737373",
+        "fontFamily": "system-ui"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T04:52:20.425Z",
+      "updated_at": "2026-02-07T04:52:20.425Z"
+    },
+    {
+      "id": "1f944d5f-1557-43a4-aa45-b54f4305b497",
+      "organization_id": "org-1",
+      "title": "Revelations2026",
+      "slug": "revelations2026",
+      "description": "reveal your potential",
+      "short_description": "reveal your potential...",
+      "event_type": "fest",
+      "status": "published",
+      "start_date": "2026-02-10T11:43",
+      "end_date": "2026-02-15T11:43",
+      "location": "Central block",
+      "tags": [],
+      "cover_image": null,
+      "theme_config": {
+        "preset": "festive",
+        "primaryColor": "#dc2626",
+        "secondaryColor": "#f1f5f9",
+        "backgroundColor": "#fef2f2",
+        "textColor": "#1f2937",
+        "accentColor": "#f59e0b",
+        "fontFamily": "Inter"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T06:14:31.894Z",
+      "updated_at": "2026-02-07T06:29:00.464Z"
+    },
+    {
+      "id": "de4be314-e406-4b5a-8b73-c9f2e0d6148f",
+      "organization_id": "org-1",
+      "title": "revelations",
+      "slug": "revelations",
+      "description": "revelations",
+      "short_description": "revelations",
+      "event_type": "fest",
+      "status": "draft",
+      "start_date": "2026-02-18T11:52",
+      "end_date": "2026-02-20T11:52",
+      "location": "",
+      "tags": [],
+      "cover_image": null,
+      "theme_config": {
+        "preset": "festive",
+        "primaryColor": "#dc2626",
+        "secondaryColor": "#f1f5f9",
+        "backgroundColor": "#fef2f2",
+        "textColor": "#1f2937",
+        "accentColor": "#f59e0b",
+        "fontFamily": "Inter"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T06:22:21.004Z",
+      "updated_at": "2026-02-07T06:22:21.004Z"
+    },
+    {
+      "id": "8c3c8f9f-890b-4631-9ff4-f68a1fa301bb",
+      "organization_id": "org-1",
+      "title": "Test Event",
+      "slug": "test-event-123",
+      "description": "Full description",
+      "short_description": "A test event",
+      "event_type": "workshop",
+      "status": "draft",
+      "start_date": null,
+      "end_date": null,
+      "location": "Room 101",
+      "tags": [],
+      "cover_image": null,
+      "theme_config": {
+        "primaryColor": "#6366f1",
+        "secondaryColor": "#f1f5f9",
+        "backgroundColor": "#ffffff",
+        "textColor": "#0f172a",
+        "accentColor": "#f59e0b",
+        "fontFamily": "Inter"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T06:24:48.458Z",
+      "updated_at": "2026-02-07T06:28:30.304Z"
+    },
+    {
+      "id": "c3082753-b084-48bc-b7a9-f4eba611cd81",
+      "organization_id": "org-1",
+      "title": "New Test Event",
+      "slug": "new-test-event",
+      "description": "Full description here",
+      "short_description": "Testing event creation",
+      "event_type": "seminar",
+      "status": "draft",
+      "start_date": null,
+      "end_date": null,
+      "location": "Room 201",
+      "tags": [],
+      "cover_image": null,
+      "theme_config": {
+        "primaryColor": "#6366f1",
+        "secondaryColor": "#f1f5f9",
+        "backgroundColor": "#ffffff",
+        "textColor": "#0f172a",
+        "accentColor": "#f59e0b",
+        "fontFamily": "Inter"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T06:27:16.819Z",
+      "updated_at": "2026-02-07T06:28:43.561Z"
+    },
+    {
+      "id": "c3eab1bb-ba15-4fa1-adfa-848b8f649521",
+      "organization_id": "org-1",
+      "title": "Gateways",
+      "slug": "gateways",
+      "description": "gateways",
+      "short_description": "gateways",
+      "event_type": "fest",
+      "status": "published",
+      "start_date": "2026-08-16T12:02",
+      "end_date": "2026-09-07T12:02",
+      "location": "",
+      "tags": [],
+      "cover_image": null,
+      "theme_config": {
+        "preset": "neon",
+        "primaryColor": "#00ff88",
+        "secondaryColor": "#f1f5f9",
+        "backgroundColor": "#0a0a0a",
+        "textColor": "#ffffff",
+        "accentColor": "#f59e0b",
+        "fontFamily": "Orbitron"
+      },
+      "enabled_modules": {
+        "registration": true,
+        "announcements": true
+      },
+      "created_at": "2026-02-07T06:33:09.880Z",
+      "updated_at": "2026-02-07T06:33:09.880Z"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "81e14859-fbea-41e8-b5f4-5c85928f3667",
+      "event_id": "evt-1",
+      "user_name": "Test User",
+      "user_email": "test@example.com",
+      "status": "registered",
+      "registered_at": "2026-02-07T05:07:29.350Z",
+      "checked_in_at": null
+    },
+    {
+      "id": "56d5af69-eded-45b3-8062-61f0b3b01a2e",
+      "event_id": "evt-1",
+      "user_name": "Verify User",
+      "user_email": "verify1588368162@test.com",
+      "status": "registered",
+      "registered_at": "2026-02-07T05:27:18.869Z",
+      "checked_in_at": null
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "event_id": "evt-1",
+      "title": "Registrations Open!",
+      "content": "Early bird registrations are now open. Limited seats available!",
+      "priority": "high",
+      "created_at": "2026-02-07T04:52:20.425Z"
+    },
+    {
+      "id": "ann-2",
+      "event_id": "evt-1",
+      "title": "Venue Update",
+      "content": "The event will be held in the newly renovated Main Auditorium.",
+      "priority": "normal",
+      "created_at": "2026-02-07T04:52:20.425Z"
+    },
+    {
+      "id": "ee175fce-250f-4a13-820f-1cbb88ad79e3",
+      "event_id": "evt-1",
+      "title": "Verify Test",
+      "content": "Test content",
+      "priority": "normal",
+      "created_at": "2026-02-07T05:27:19.022Z"
+    }
+  ]
+}
